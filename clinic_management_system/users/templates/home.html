@@ -1,0 +1,109 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Management System</title>
+  <style>
+   body {
+      margin: 0;
+      font-family: arial;
+      background: url("{% static 'images/Yes.jpg' %}") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Top green bar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color:#1e05ff;/* Dark green */
+      padding: 15px 30px;
+      color: white;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    .navbar .title {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar ul li {
+      display: inline;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: rgb(240, 236, 236);
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color:  #9d9db5; 
+    }
+
+    /* Content section */
+    .content {
+      padding: 60px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #2923d6;
+      margin-bottom: 10px;
+      font-size: 60px;
+      margin-top: 10px;
+    }
+
+    p {
+      font-size: 23px;
+      color: #333;
+
+    }
+.card {
+  background: rgba(255, 255, 255, 0.7); /* white with transparency */
+  padding: 50px;
+  margin: 60px auto;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px); /* soft blur behind text */
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Top bar with navigation -->
+  <div class="navbar">
+    <div class="title">Clinic Management System</div>
+    <ul>
+      <li><a href="{% url 'home'%}">Home</a></li>
+      <li><a href="{% url 'patients'%}">Patients</a></li>
+      <li><a href="{% url 'medicine'%}">Medicines</a></li>
+      <li><a href="{% url 'appointments' %}">Appointments</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content (no card) -->
+  <div class="content">
+  <div class="card">
+    <h2>Welcome to the Clinic Inventory System</h2>
+    <p>Manage your Medicines, Patients, Appointments, and Symptoms efficiently.</p>
+  </div>
+</div>
+
+
+</body>
+</html>
