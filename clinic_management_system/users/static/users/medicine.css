@@ -1,93 +1,103 @@
-body { 
+body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f4f4; 
+  background: url("../images/bolong.jpg") no-repeat center center fixed;
+  background-size: cover;
 }
 
-.navbar { 
-  display: flex; 
-  justify-content: space-between; 
-  align-items: center; 
-  background:  #1e05ff;  
-  padding: 15px 30px; 
-  color: white; 
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e05ff;
+  padding: 15px 30px;
+  color: white;
 }
 
-.navbar .title { 
-  font-size: 22px; 
-  font-weight: bold; 
+.navbar .title {
+  font-size: 22px;
+  font-weight: bold;
 }
 
-.navbar ul { 
-  list-style: none; 
-  margin: 0; 
-  padding: 0; 
-  display: flex; 
-  gap: 20px; 
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
 }
 
-.navbar ul li a { 
-  text-decoration: none; 
-  color: white; 
-  font-weight: bold; 
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
 }
 
-.navbar ul li a:hover { 
-  color: #9d9db5; 
+.navbar ul li a:hover {
+  color: #9d9db5;
 }
 
-.content { 
-  padding: 30px; 
-  text-align: center; 
+/* Content */
+.content {
+  padding: 30px;
+  text-align: center;
 }
 
-.card { 
-  background: white; 
-  padding: 20px; 
-  margin: 20px auto; 
-  width: 100%; 
-  max-width: 1000px; 
-  border-radius: 8px; 
-  box-shadow: 0px 2px 5px rgba(0,0,0,0.2); 
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 20px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
 }
 
-h2 { 
-  color:  #133688; 
+h2 {
+  color: #133688;
 }
 
-table { 
-  width: 100%; 
-  border-collapse: collapse; 
-  margin-top: 20px; 
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
 }
 
-table, th, td { 
-  border: 1px solid #ccc;
+table,
+th,
+td {
+  border: 1px solid #090909;
 }
 
-th, td { 
+th,
+td {
   padding: 10px;
   text-align: center;
 }
 
-th { 
-  background-color: #2e4b7d; 
+th {
+  background-color: #2e4b7d;
   color: white;
 }
 
-button { 
-  background:#2e4b7d;
-  color: white; 
-  padding: 10px 15px; 
-  border: none; 
+/* Buttons */
+button {
+  background: #2e4b7d;
+  color: white;
+  padding: 10px 15px;
+  border: none;
   border-radius: 30px;
-  cursor: pointer; 
+  cursor: pointer;
+  margin: 5px;
 }
 
-button:hover { 
-  background: #870303; 
+button:hover {
+  background: #870303;
 }
 
+/* Search Bar */
 .search-bar {
   width: 50%;
   padding: 8px 12px;
@@ -96,8 +106,8 @@ button:hover {
   border: 1px solid #ccc;
 }
 
-/* Modal Styles */
-.modal { 
+/* Modal */
+.modal {
   display: none;
   position: fixed;
   z-index: 1000;
@@ -105,7 +115,7 @@ button:hover {
   top: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.5); 
+  background: rgba(0, 0, 0, 0.5);
 }
 
 .modal-content {
@@ -115,27 +125,28 @@ button:hover {
   border-radius: 30px;
   width: 400px;
   text-align: left;
+  margin-top: 10%;
 }
 
 .close {
   float: right;
   font-size: 20px;
-  cursor: pointer; 
+  cursor: pointer;
 }
 
 .form-group {
-  margin-bottom: 15px; 
+  margin-bottom: 15px;
 }
 
-label { 
+label {
   display: block;
   margin-bottom: 5px;
-  font-weight: bold; 
+  font-weight: bold;
 }
 
-input { 
+input {
   width: 100%;
   padding: 10px 1px;
-  border: 1px solid #ccc; 
+  border: 1px solid #ccc;
   border-radius: 4px;
 }

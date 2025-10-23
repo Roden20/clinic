@@ -9,11 +9,17 @@
   <!-- FullCalendar CSS -->
   <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css" rel="stylesheet">
 
-  <style>
+  <style> 
+    .fc-toolbar-title {
+      font-size: 24px;
+      font-family: "Times New Roman", Times, serif;
+    }
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
-      background: #f4f4f4;
+      background: url("{% static 'images/appointment.jpg' %}") no-repeat center center fixed;
+      background-size: cover;
     }
 
     .navbar {
@@ -72,14 +78,14 @@
 
     .modal-content {
       background: white;
-      padding: 20px;
-      border-radius: 8px;
+      padding: 15px 32px;
+      border-radius: 10px;
       width: 400px;
     }
 
     .modal-content input {
       width: 100%;
-      padding: 8px;
+      padding: 6px;
       margin: 10px 0;
       border-radius: 4px;
       border: 1px solid #ccc;
